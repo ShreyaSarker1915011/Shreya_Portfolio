@@ -4,191 +4,517 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <meta name="description"
+        content="Shreya Sarker – Biomedical Engineer and Graduate Research Assistant at KUET, working on biomedical image and signal analysis, explainable AI and neuroengineering.">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Shreya Sarker-Portfolio</title>
+    <title>Shreya Sarker | Portfolio</title>
 </head>
 
 <body>
-    
 
-
+    <!-- ===================== HEADER ===================== -->
     <header class="header">
         <a href="#home" class="logo">Shreya Sarker</a>
         <i class="bx bx-menu" id="menu-icon"></i>
 
-        
-
         <nav class="navbar">
-            <a href="#home">Home</a>
+            <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#testimonial">Testimonial</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#publications">Publications</a>
+            <a href="#projects">Projects</a>
+            <a href="#awards">Awards</a>
             <a href="#contact">Contact</a>
-
-
         </nav>
     </header>
-    
+
+    <!-- ===================== HOME ===================== -->
     <section class="home" id="home">
         <div class="home-img">
-            <img src="assests/sh.jpg" alt="Profile Image">
-
+            <img src="assests/brain.jpg" alt="Illustration of the human brain">
         </div>
 
         <div class="home-content">
             <h3>Hi, I'm</h3>
             <h1>Shreya Sarker</h1>
-            <h3>Biomedical Engineer</h3>
-            <p> Graduated from Khulna University of Engineering, Khulna, Bangladesh, I was honored with four deans
-                award.
+            <h3>Biomedical <span>Engineer</span></h3>
+            <p>
+                M.Sc. student and Graduate Research Assistant in Biomedical Engineering at Khulna University of
+                Engineering &amp; Technology (KUET), Bangladesh. I want to understand how brain dynamics change in
+                neurological disorders, and to use that understanding to develop therapeutic interventions such as
+                non-invasive neuromodulation.
             </p>
-            <div class="social-media">
-                <a href="#"><i class='bx bxl-linkedin'></i></a>
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="#"><i class='bx bxl-instagram'></i></a>
-            </div>
-            <a href="#" class="btn">Download CV</a>
         </div>
     </section>
 
-
-
-
+    <!-- ===================== ABOUT ===================== -->
     <section class="about" id="about">
+        <div class="about-img">
+            <img src="assests/image.jpg" alt="Shreya Sarker">
+        </div>
+
         <div class="about-content">
             <h2 class="heading">About <span>Me</span></h2>
-            <h3>I'm an <span>Engineer</span></h3>
-            <p>My technical expertise includes programming in MATLAB, Python (PyTorch, TensorFlow, Keras), and C/C++,
-                along with experience in simulation and design tools such as NI Multisim, Arduino, Simulink and COMSOL
+            <p>
+                I have hands-on experience in neurological MRI classification and segmentation, explainable AI,
+                physiological signal processing and multimodal healthcare data analysis.
             </p>
-            <a href="#" class="btn">Read More</a>
+            <p>
+                My main interest is non-invasive neuromodulation and how the brain and body respond to it. Building
+                on my MRI research in focal cortical dysplasia and my machine-learning work on physiological signals,
+                I aim to use EEG and wearable sensor data to monitor neural and autonomic responses to stimulation,
+                including sensory flicker and vagus nerve stimulation. I also want to combine these signals with
+                clinical data to model how neurological disorders progress and respond to treatment.
+            </p>
+
+            <div class="quick-facts">
+                <div class="fact"><span class="fact-num">3.88</span><span class="fact-label">B.Sc. CGPA (Rank 3rd)</span></div>
+                <div class="fact"><span class="fact-num">2</span><span class="fact-label">Publications</span></div>
+                <div class="fact"><span class="fact-num">5</span><span class="fact-label">Academic projects</span></div>
+            </div>
         </div>
     </section>
-    
-        <section class="services" id="services">
-            <h2 class="heading">My <span>Services</span></h2>
-            <div class="services-container">
-                <div class="services-box">
-                    <i class="bx bx-code"></i>
-                    <h3>Research Interests</h3>
-                    <p>My research interests include:
 
-                        Neuroengineering; AI-based Applications in Medical Imaging; Biomedical Signal and Image
-                        Processing; Deep Learning; Computer Vision; Disease & Cancer Diagnostic; Domain Adaptation,
-                        Federated Learning; LLM; Bioinformatics</p>
-                    <a href="#" class="btn">Read More</a>
+    <!-- ===================== RESEARCH INTERESTS & SKILLS ===================== -->
+    <section class="services" id="research">
+        <h2 class="heading">Research <span>&amp; Skills</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class="bx bx-brain"></i>
+                <h3>Research Interests</h3>
+                <ul class="tag-list">
+                    <li>Biomedical Image &amp; Signal Processing</li>
+                    <li>Machine Learning for Neurological Disorders</li>
+                    <li>Explainable AI for Neurological Disorders</li>
+                    <li>Multimodal Biomedical Data Integration</li>
+                    <li>Neuroengineering &amp; Wearable Biomedical Devices</li>
+                    <li>Sensor Informatics &amp; Personalized Healthcare</li>
+                    <li>Neuromodulation &amp; Neural Interfaces</li>
+                    <li>LLMs for Physiological &amp; Health Data</li>
+                    <li>Knowledge Graphs for Biomedical Applications</li>
+                </ul>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-code-alt"></i>
+                <h3>Technical Strengths</h3>
+                <div class="skill-group">
+                    <h4>Programming</h4>
+                    <ul class="tag-list">
+                        <li>C/C++</li>
+                        <li>Python</li>
+                        <li>MATLAB</li>
+                        <li>Artificial Intelligence</li>
+                        <li>Machine Learning</li>
+                        <li>Deep Learning</li>
+                    </ul>
                 </div>
-
-                <div class="services-box">
-                    <i class="bx bx-palette"></i>
-                    <h3>Education</h3>
-                    <p>My research interests include:
-
-                        Neuroengineering; AI-based Applications in Medical Imaging; Biomedical Signal and Image
-                        Processing; Deep Learning; Computer Vision; Disease & Cancer Diagnostic; Domain Adaptation,
-                        Federated Learning; LLM; Bioinformatics</p>
-                    <a href="#" class="btn">Read More</a>
+                <div class="skill-group">
+                    <h4>Simulation &amp; Hardware</h4>
+                    <ul class="tag-list">
+                        <li>Ansys</li>
+                        <li>NI Multisim</li>
+                        <li>Arduino</li>
+                        <li>Simulink</li>
+                        <li>BIOPAC</li>
+                    </ul>
                 </div>
-
-                <div class="services-box">
-                    <i class="bx bxl-android"></i>
-                    <h3>Thesis&projects</h3>
-                    <p>My research interests include:
-
-                        Neuroengineering; AI-based Applications in Medical Imaging; Biomedical Signal and Image
-                        Processing; Deep Learning; Computer Vision; Disease & Cancer Diagnostic; Domain Adaptation,
-                        Federated Learning; LLM; Bioinformatics</p>
-                    <a href="#" class="btn">Read More</a>
+                <div class="skill-group">
+                    <h4>Others</h4>
+                    <ul class="tag-list">
+                        <li>LaTeX</li>
+                        <li>IoT</li>
+                        <li>Microsoft Office</li>
+                        <li>Teamwork</li>
+                        <li>Leadership</li>
+                    </ul>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="testimonial" id="testimonial">
-            <div class="testimonial-box">
-                <h2 class="heading">Testimonials</h2>
-                <div class="wrapper">
-                    <div class="testimonial-item">
-                        <img src="assests/name.jpg" alt="">
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="education alt-bg" id="education">
+        <h2 class="heading">My <span>Education</span></h2>
 
-                        <h2>Bsc</h2>
-                        <div class="rating">
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                        </div>
-                        <p>Dean’s Award (3 Times: 2018-19, 2020-21, 2021-22)
-                            The Dean’s Award is given to the students having CGPA 3.75 or above in one academic year.
-                        </p>
-                    </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">Jan 2026 – Present</div>
+                <div class="timeline-card">
+                    <h3>M.Sc. in Biomedical Engineering</h3>
+                    <h4>Khulna University of Engineering &amp; Technology (KUET), Bangladesh</h4>
+                    <p class="badge">CGPA: 3.88 / 4.00</p>
+                </div>
+            </div>
 
-                    <div class="testimonial-item">
-                        <img src="assests/sh.jpg" alt="">
+            <div class="timeline-item">
+                <div class="timeline-date">Completed Oct 2025</div>
+                <div class="timeline-card">
+                    <h3>B.Sc. in Biomedical Engineering</h3>
+                    <h4>Khulna University of Engineering &amp; Technology (KUET), Bangladesh</h4>
+                    <p class="badge">CGPA: 3.88 / 4.00 &nbsp;·&nbsp; Rank: 3rd</p>
+                    <p><strong>Selected courses:</strong> Human Anatomy, Biochemistry, Computer Programming,
+                        Numerical Methods and Statistics, Bioinformatics, Biomedical Devices and Control, Radiation
+                        and Ultrasound Imaging, Brain and Neuro Engineering, Biomechanics, Biomedical Signal and
+                        Image Processing.</p>
+                </div>
+            </div>
 
-                        <h2>Dean's Award</h2>
-                        <div class="rating">
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                        </div>
-                        <p>Dean’s Award (3 Times: 2018-19, 2020-21, 2021-22)
-                            The Dean’s Award is given to the students having CGPA 3.75 or above in one academic year.
-                        </p>
-                    </div>
-                    <div class="testimonial-item">
-                        <img src="assests/name.jpg" alt="">
+            <div class="timeline-item">
+                <div class="timeline-date">Jun 2019</div>
+                <div class="timeline-card">
+                    <h3>HSC in Science</h3>
+                    <h4>Cantonment Public School &amp; College, Rangpur, Bangladesh</h4>
+                    <p class="badge">GPA: 5.00 / 5.00</p>
+                </div>
+            </div>
 
-                        <h2>Scholarship</h2>
-                        <div class="rating">
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                            <i class="bx bxs-star" id="star"></i>
-                        </div>
-                        <p>Dean’s Award (3 Times: 2018-19, 2020-21, 2021-22)
-                            The Dean’s Award is given to the students having CGPA 3.75 or above in one academic year.
-                        </p>
+            <div class="timeline-item">
+                <div class="timeline-date">Feb 2017</div>
+                <div class="timeline-card">
+                    <h3>SSC in Science</h3>
+                    <h4>Ahammad Uddin Shah Shishu Niketon School and College, Gaibandha, Bangladesh</h4>
+                    <p class="badge">GPA: 5.00 / 5.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="experience" id="experience">
+        <h2 class="heading">Research &amp; Teaching <span>Experience</span></h2>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">Jan 2026 – Present</div>
+                <div class="timeline-card">
+                    <h3>Graduate Research Assistant</h3>
+                    <h4>Khulna University of Engineering &amp; Technology</h4>
+                    <p><strong>Supervisor:</strong> Dr. Md. Bashir Uddin, Professor, KUET</p>
+                    <p><strong>Topic:</strong> Multimodal Stroke Monitoring Using CT Imaging and Physiological Data</p>
+                    <ul>
+                        <li>Cleaning and curating clinical CT scans from stroke patients to characterize cerebral
+                            abnormalities.</li>
+                        <li>Investigating multimodal fusion of CT features with ECG, SpO<sub>2</sub>, blood pressure
+                            and clinical variables for patient-specific stroke assessment.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Feb 2026 – Present</div>
+                <div class="timeline-card">
+                    <h3>Graduate Teaching Assistant</h3>
+                    <h4>Department of Biomedical Engineering, KUET</h4>
+                    <ul>
+                        <li>Taught Numerical Methods &amp; Statistics, Biomedical Signal Processing, and Biomedical
+                            Modeling &amp; Simulation.</li>
+                        <li>Gave lectures, graded lab reports, quizzes and homework, proctored exams and held office
+                            hours.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Feb 2024 – Jul 2025</div>
+                <div class="timeline-card">
+                    <h3>Undergraduate Research Assistant</h3>
+                    <h4>Khulna University of Engineering &amp; Technology</h4>
+                    <p><strong>Supervisor:</strong> Amit Dutta Roy, Assistant Professor (On Leave), KUET</p>
+                    <p><strong>Topic:</strong> Alzheimer's and Focal Cortical Dysplasia (FCD) Type II Disease
+                        Detection via Self-Attention-Based Convolutional Neural Network</p>
+                    <ul>
+                        <li>Developed a hybrid ViT-CNN model to classify FCD II disease stages from FLAIR MRI scans.
+                        </li>
+                        <li>Concatenated CNN-derived spatial features with ViT attention embeddings to capture local
+                            and global patterns.</li>
+                        <li>Performed binary classification on the OpenNeuro dataset and used Grad-CAM for
+                            explainability.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PUBLICATIONS ===================== -->
+    <section class="publications alt-bg" id="publications">
+        <h2 class="heading">My <span>Publications</span></h2>
+
+        <div class="pub-list">
+            <div class="pub-item">
+                <div class="pub-icon"><i class="bx bx-award"></i></div>
+                <div class="pub-body">
+                    <p class="pub-authors"><strong>S. Sarker</strong>, S. Khan, and A. D. Roy</p>
+                    <h3>Focal Cortical Dysplasia Type II Classification from Brain MRI: A HybridViT Approach</h3>
+                    <p class="pub-venue">12th IEEE International WIE Conference on Electrical and Computer
+                        Engineering (IEEE WIECON-ECE 2026), 2026.</p>
+                    <div class="pub-tags">
+                        <span class="status accepted">Accepted</span>
+                        <span class="status award">Best Paper Award</span>
                     </div>
                 </div>
             </div>
-        </section>
 
-
-        <section class="contact" id="contact">
-            <h2 class="heading">Contact <span>Me</span></h2>
-
-            <form action="#">
-                <div class="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email" name="Email" placeholder="Email address">
+            <div class="pub-item">
+                <div class="pub-icon"><i class="bx bx-file"></i></div>
+                <div class="pub-body">
+                    <p class="pub-authors">J. Debnath, <strong>S. Sarker</strong>, and A. K. Sarkar</p>
+                    <h3>Lung Cancer Detection Using 2.4 GHz Microstrip Patch Antenna with a Five-Layer Anatomical
+                        Lung Phantom</h3>
+                    <p class="pub-venue">IEEE Biomedical Engineering, Computer and Information Technology for Health
+                        (BECITHCON), 2026.</p>
+                    <div class="pub-tags">
+                        <span class="status accepted">Accepted</span>
+                    </div>
                 </div>
-                <div class="input-box">
-                    <input type="number" placeholder="Phone number">
-                    <input type="text" placeholder="Email subject">
-                </div>
-                <textarea name="message" id=""  cols="30'" rows="10" placeholder="Your message"></textarea>
-                 <input  type="submit" value="Send message" class="btn"> 
-            </form>
-        </section>
-
-
-        <footer class="footer">
-            <div class="social">
-            <a href="#"><i class='bx bxl-linkedin'></i></a>
-            <a href="#"><i class='bx bxl-facebook'></i></a>
-            <a href="#"><i class='bx bxl-instagram'></i></a>  
             </div>
-            <p class="copyright">
-                &copy;Shreya Sarker-All Rights Reserved
-            </p>
-        </footer>
-        <script src="script.js"></script>
+
+            <div class="pub-item">
+                <div class="pub-icon"><i class="bx bx-file"></i></div>
+                <div class="pub-body">
+                    <p class="pub-authors">S. J. Palma, <strong>S. Sarker</strong>, Z. Sultana, and T. B. Haider</p>
+                    <h3>Development of a Low-Cost Smart IoT-Based Virtual Doctor Robot for Telemedicine</h3>
+                    <p class="pub-venue">5th IEEE International Conference on Electrical, Computer and Communication
+                        Engineering (IEEE ECCE 2027), 2027.</p>
+                    <div class="pub-tags">
+                        <span class="status review">Under Review</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pub-item">
+                <div class="pub-icon"><i class="bx bx-file"></i></div>
+                <div class="pub-body">
+                    <p class="pub-authors">S. Khan, <strong>S. Sarker</strong>, and A. D. Roy</p>
+                    <h3>ResGBoost: A Hybrid ResNet18 &amp; Gradient Boosting Framework for Multimodal Stress
+                        Classification Using Non-EEG Signals</h3>
+                    <p class="pub-venue">5th IEEE International Conference on Electrical, Computer and Communication
+                        Engineering (IEEE ECCE 2027), 2027.</p>
+                    <div class="pub-tags">
+                        <span class="status review">Under Review</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="projects" id="projects">
+        <h2 class="heading">Academic <span>Projects</span></h2>
+
+        <div class="services-container">
+            <div class="services-box project-box">
+                <i class="bx bx-droplet"></i>
+                <span class="project-date">Dec 2022</span>
+                <h3>Noninvasive Blood Glucose Monitoring Using Near-Infrared Sensing</h3>
+                <ul>
+                    <li>Built a 940 nm NIR glucose-monitoring prototype on an Arduino Uno.</li>
+                    <li>Developed a signal-processing and regression pipeline to estimate blood glucose from optical
+                        measurements.</li>
+                    <li>Validated on 15 subjects against a commercial glucometer: 72.1% average accuracy, with key
+                        error sources identified.</li>
+                </ul>
+                <div class="tool-tags"><span>Arduino</span><span>NIR sensing</span><span>Regression</span></div>
+            </div>
+
+            <div class="services-box project-box">
+                <i class="bx bx-pulse"></i>
+                <span class="project-date">Jun 2023</span>
+                <h3>Fetal ECG Extraction via NLMS Adaptive Noise Cancellation</h3>
+                <ul>
+                    <li>Implemented a SISO adaptive noise canceller in MATLAB using NLMS (12th-order filter, step
+                        size 0.001) to remove maternal ECG and recover fetal ECG.</li>
+                    <li>Used the average of three abdominal channels as primary input and three thoracic channels as
+                        maternal reference (public fetal ECG dataset).</li>
+                    <li>Compared the extracted signal with a reference fetal ECG.</li>
+                </ul>
+                <div class="tool-tags"><span>MATLAB</span><span>Adaptive filtering</span><span>ECG</span></div>
+            </div>
+
+            <div class="services-box project-box">
+                <i class="bx bx-wifi"></i>
+                <span class="project-date">Nov 2023</span>
+                <h3>IoT-Based Remote Health Monitoring System</h3>
+                <ul>
+                    <li>Built an Arduino-based IoT system combining ECG, heart rate, SpO<sub>2</sub> and temperature
+                        sensing.</li>
+                    <li>Enabled real-time acquisition and ThingSpeak visualization for remote monitoring and early
+                        abnormality detection.</li>
+                    <li>Identified ECG electrode sensitivity and sensor accuracy as key targets for improvement.</li>
+                </ul>
+                <div class="tool-tags"><span>Arduino</span><span>IoT</span><span>ThingSpeak</span></div>
+            </div>
+
+            <div class="services-box project-box">
+                <i class="bx bx-show"></i>
+                <span class="project-date">Sep 2024</span>
+                <h3>Iris Recognition through Segmentation Using MATLAB</h3>
+                <ul>
+                    <li>Built an end-to-end MATLAB iris recognition pipeline for automated biometric identification.
+                    </li>
+                    <li>Applied Canny edge detection, Hough transform, gamma correction and FFT filtering to improve
+                        iris boundary and feature extraction.</li>
+                    <li>Automated iris-template matching for identity verification.</li>
+                </ul>
+                <div class="tool-tags"><span>MATLAB</span><span>Image processing</span><span>Biometrics</span></div>
+            </div>
+
+            <div class="services-box project-box">
+                <i class="bx bx-bot"></i>
+                <span class="project-date">Jan 2025</span>
+                <h3>IoT-Based Virtual Doctor Robot</h3>
+                <ul>
+                    <li>Developed an Arduino-based virtual doctor robot with Bluetooth mobility controlled from an
+                        Android app.</li>
+                    <li>Integrated temperature, heart-rate and SpO<sub>2</sub> sensors for real-time vital-sign
+                        acquisition.</li>
+                    <li>Sent sensor data to ThingSpeak for online storage and remote viewing by a doctor.</li>
+                </ul>
+                <div class="tool-tags"><span>Arduino</span><span>Bluetooth</span><span>Telemedicine</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== AWARDS ===================== -->
+    <section class="testimonial alt-bg" id="awards">
+        <div class="testimonial-box">
+            <h2 class="heading">Achievements <span>&amp; Awards</span></h2>
+            <div class="wrapper">
+                <div class="testimonial-item">
+                    <div class="award-icon"><i class="bx bx-trophy"></i></div>
+                    <h2>Best Paper Award</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i>
+                    </div>
+                    <p>Session Best Paper Award, Technical Session TS-6 (BNMI: Brain MRI &amp; Neuro-Imaging with Deep
+                        Learning), 12th IEEE WIECON-ECE 2026, for "Focal Cortical Dysplasia Type II Classification
+                        from Brain MRI: A HybridViT Approach."</p>
+                </div>
+
+                <div class="testimonial-item">
+                    <div class="award-icon"><i class="bx bx-medal"></i></div>
+                    <h2>Dean's Merit List</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i>
+                    </div>
+                    <p>Dean's Merit List Award (Years I–IV) for sustained academic excellence in Biomedical
+                        Engineering at KUET.</p>
+                </div>
+
+                <div class="testimonial-item">
+                    <div class="award-icon"><i class="bx bx-book-reader"></i></div>
+                    <h2>Merit Scholarships</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i><i class="bx bxs-star star"></i><i
+                            class="bx bxs-star star"></i>
+                    </div>
+                    <p>Academic Merit Scholarship in SSC and HSC, and Merit Scholarship in the Junior School
+                        Certificate (Grade 8), Board of Intermediate &amp; Secondary Education (BISE), Dinajpur,
+                        Bangladesh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== LEADERSHIP & TRAINING ===================== -->
+    <section class="leadership" id="leadership">
+        <h2 class="heading">Leadership <span>&amp; Training</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class="bx bx-group"></i>
+                <span class="project-date">Jun 2024 – Oct 2025</span>
+                <h3>Vice President</h3>
+                <p>Greater Rangpur Division Student's Association (GRD), KUET.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-world"></i>
+                <span class="project-date">Aug 2025 – Oct 2025</span>
+                <h3>Aspire Leaders Program 2025</h3>
+                <p>Aspire Institute. A 40-hour global leadership program covering leadership, communication,
+                    critical thinking, problem-solving, career development and social impact planning.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-certification"></i>
+                <span class="project-date">May 2025 – Mar 2026</span>
+                <h3>Coursera Certifications</h3>
+                <ul class="tag-list">
+                    <li>Python Programming</li>
+                    <li>Machine Learning</li>
+                    <li>Deep Learning with PyTorch</li>
+                    <li>Generative Adversarial Networks</li>
+                    <li>Neuroscience for Neuroimaging</li>
+                </ul>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-buildings"></i>
+                <span class="project-date">Dec 2024</span>
+                <h3>Industrial Visit</h3>
+                <p>Bangladesh Council of Scientific and Industrial Research (BCSIR).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact alt-bg" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-info">
+            <a href="mailto:shreyasarkerdristy@gmail.com" class="contact-card">
+                <i class="bx bx-envelope"></i>
+                <span>shreyasarkerdristy@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shreya-sarker-6bb84a3a6/" target="_blank" rel="noopener"
+                class="contact-card">
+                <i class="bx bxl-linkedin"></i>
+                <span>LinkedIn Profile</span>
+            </a>
+            <div class="contact-card">
+                <i class="bx bx-map"></i>
+                <span>Khulna, Bangladesh</span>
+            </div>
+        </div>
+
+        <div class="cv-download">
+            <a href="assests/Shreya_Sarker_CV.pdf" class="btn" download><i class="bx bx-download"></i> Download
+                CV</a>
+        </div>
+
+        <!-- The form opens the visitor's email app with the message filled in (see script.js). -->
+        <form id="contact-form">
+            <div class="input-box">
+                <input type="text" id="cf-name" placeholder="Full Name" required>
+                <input type="email" id="cf-email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="text" id="cf-subject" placeholder="Email Subject" required>
+            </div>
+            <textarea id="cf-message" rows="10" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="social">
+            <a href="https://www.linkedin.com/in/shreya-sarker-6bb84a3a6/" target="_blank" rel="noopener"
+                aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="mailto:shreyasarkerdristy@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+        </div>
+        <p class="copyright">&copy; <span id="year">2026</span> Shreya Sarker. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
